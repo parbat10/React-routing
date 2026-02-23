@@ -1,0 +1,25 @@
+/* EachProduct.css */
+
+.single-product {
+  display: flex;
+  gap: 50px;
+  padding: 60px;
+  align-items: center;
+}
+
+.single-product img {
+  width: 350px;
+  height: 350px;
+  object-fit: contain;
+}
+
+.product-details h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.product-details p {
+  margin: 8px 0;
+  font-size: 16px;
+  color: #444;
+}
